@@ -1,3 +1,6 @@
-.qodo/
-.DS_Store
-.idea/
+anaconda_projects/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
